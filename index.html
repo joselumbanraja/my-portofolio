@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jose’s Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  </head>
+  <body>
+    <!-- ===== NAVBAR ===== -->
+    <header class="navbar">
+      <h1 class="logo">Jose Rafael Lumban Raja<span>.</span></h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#career">Career</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#findme">Find Me At</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="home" class="hero">
+      <div class="hero-container">
+        <div class="hero-text">
+          <h2>Hi, I’m <span class="highlight">Jose Rafael Lumbanraja👋</span></h2>
+          <p>
+            Final year <strong>Computer Technology student at Del Institute of Technology</strong> with strong interests in
+            <strong>Internet of Things, DevOps</strong> and <strong>Software Engineering</strong>.
+            I have experience in implementing Infrastructure as Code (IaC) using Docker, Kubernetes, Ansible, and OpenTofu,
+            experienced in developing IoT-based automation systems with ESP32, Raspberry Pi, Node-RED, and Grafana, as well as web and mobile applications using Flutter,
+            PHP, MySQL, and JavaScript, and experience in CI/CD pipelines, code testing, and version control with Git.
+          </p>
+          <a href="#projects" class="btn">View My Work</a>
+        </div>
+      
+        <div class="hero-image">
+          <img src="img/pasft/me.jpg" alt="Jose Portrait" />
+        </div>
+      </div>
+    </section>
+
+<!-- ===== SKILLS SECTION ===== -->
+    <section id="skills" class="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>DevOps Tools</h3>
+          <p>Docker, Kubernetes, Ansible, OpenTofu, CI/CD (GitHub Actions)</p>
+        </div>
+        <div class="skill-card">
+          <h3>Internet of Things Tools</h3>
+          <p>ESP32, Raspberry Pi, Node-RED, MQTT, Blynk, InfluxDB, Grafana</p>
+          </div>
+        <div class="skill-card">
+          <h3>Software Tools</h3>
+          <p>Laravel, Flutter, HTML&CSS, JavaScript, PHP, Rest API, MySQL</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAREER SECTION -->
+    <section id="career" class="career">
+      <h2 class="section-title">Career</h2>
+    
+      <div class="career-tabs">
+        <button class="tab-btn active" data-tab="experience">Experience</button>
+        <button class="tab-btn" data-tab="cv">Curriculum Vitae</button>
+      </div>
+    
+      <div class="career-content active" id="experience">
+        <div class="experience-list">
+          <div class="experience-item">
+            <h3>Codveda Technology Web Development Intern</h3>
+            <span>Nov 2025 | Dec 2025</span>
+            <p>
+              Participated in web design, development, and implementation projects, contributing to the creation of responsive and visually appealing web applications using HTML, CSS, and JavaScript.
+            </p>
+            <a href="img/certification/Jose Rafael Lumban Raja.pdf" target="_blank" class="btn-view-certi">
+              📄 View Certification
+            </a>
+          </div>
+        
+          <div class="experience-item">
+            <h3>STUDENT LEADERSHIP</h3>
+            <span>Aug 2024 - Aug 2025</span>
+            <p>
+              Guide and support new students in adapting, helping students adjust to dorm life and university culture successfully.
+            </p>
+            <a href="img/certification/Sertifikat Student Leadership - Jose Lumbanraja.pdf" target="_blank" class="btn-view-certi">
+              📄 View Certification
+            </a>
+          </div>
+        
+          <div class="experience-item">
+            <h3>Del Data Science Club</h3>
+            <span>Aug 2024 | Aug 2025</span>
+            <p>
+              Learned the fundamentals of Python programming and data science through collaborative projects and workshops.
+            </p>
+            <a href="img/certification/Sertifikat DDSC - Jose Lumbanraja.png" target="_blank" class="btn-view-certi">
+              📄 View Certification
+            </a>
+          </div>
+          
+        </div>
+      </div>
+    
+      <!-- CV CONTENT -->
+      <div class="career-content" id="cv">
+        <div class="cv-preview">
+          <p>You can view or download my latest Curriculum Vitae below:</p>
+          <div class="cv-buttons">
+            <a href="img/cv/CV_JoseRafaelLumbanRaja.pdf" target="_blank" class="btn-view">
+              📄 View CV
+            </a>
+            <a href="img/cv/CV_JoseRafaelLumbanRaja.pdf" download class="btn-download">
+              ⬇️ Download CV
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section id="projects" class="projects">
+      <h2>Projects</h2>
+    
+      <div class="project-grid">
+        <div class="project-card" data-gallery="fermentation">
+          <img src="img/IoT-Fermentation.jpg" alt="Coffee IoT" class="project-img" />
+          <h3>Coffee Fermentation Monitoring System</h3>
+          <p>
+            IoT-based system using ESP32 for monitoring temperature, humidity, and pH during coffee fermentation.
+            Integrated with Google Sheets and Blynk for data logging.
+          </p>
+          <a href="https://github.com/joselumbanraja/IoT-Based-Coffee-Fermentation-Monitoring-System" class="btn">View Code</a>
+        </div>
+      
+        <div class="project-card" data-gallery="ecommerce">
+          <img src="img/laravel-web/Laravel-E-ecommerce.png" alt="E-commerce Website" class="project-img" />
+          <h3>Website E-commerce Ijabu Coffee Balige</h3>
+          <p>
+            Developed an e-commerce website using Laravel with product catalog, cart, and order processing
+            including admin CRUD features and authentication system.
+          </p>
+          <a href="https://github.com/joselumbanraja/Laravel-e-commerce" class="btn">View Code</a>
+        </div>
+      
+        <div class="project-card" data-gallery="flutter">
+          <img src="img/home.png" alt="Flutter App" class="project-img" />
+          <h3>App Monitoring & Control Coffee Fermentation</h3>
+          <p>
+            A Flutter mobile app for real-time coffee fermentation monitoring and control,
+            integrated with MQTT and IoT cloud services.
+          </p>
+          <a href="https://github.com/joselumbanraja/Coffee-Fermentation-Monitoring-Control-App" class="btn">View Code</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MODAL GALLERY ===== -->
+    <div id="galleryModal">
+      <span class="close">&times;</span>
+      <img id="galleryImage" src="" alt="Project Screenshot" />
+    </div>
+
+<!-- ===== FIND ME AT SECTION ===== -->
+<section id="findme" class="findme">
+  <h2>Find Me At</h2>
+  <div class="social-links">
+    <a href="mailto:lumbanrajajose@gmail.com" target="_blank" class="social-btn email">
+      <i class="fas fa-envelope"></i> Email
+    </a>
+    <a href="https://www.linkedin.com/in/jose-lumbanraja-4bb850291/" target="_blank" class="social-btn linkedin">
+      <i class="fab fa-linkedin"></i> LinkedIn
+    </a>
+    <a href="https://github.com/joselumbanraja" target="_blank" class="social-btn github">
+      <i class="fab fa-github"></i> GitHub
+    </a>
+  </div>
+</section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <p>© 2025 Jose Rafael Lumban Raja</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
